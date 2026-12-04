@@ -1,6 +1,6 @@
 {
   "name": "gry",
-  "version": "6.1.1",
+  "version": "6.1.2",
   "description": "A minimalist NodeJS wrapper for the `git` commands. `gry` stands for the Git RepositorY.",
   "main": "lib/index.js",
   "directories": {
